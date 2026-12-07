@@ -1,0 +1,108 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-07T04:17:29.015Z",
+  "posts": [
+    {
+      "id": "c3a2ecc6-664e-440e-b495-9427a9a35934",
+      "title": "Grid Storage Briefs",
+      "slug": "grid-storage-briefs",
+      "url": "/blog/grid-storage-briefs",
+      "tags": [],
+      "excerpt": "Daily grid storage briefs tracking battery deployments, interconnection queues, policy shifts, and the AI-driven demand reshaping power infrastructure.",
+      "featuredImageUrl": "/assets/cpt/blog-grid-storage-briefs.webp",
+      "updatedAt": "2026-12-07T04:15:36.849Z"
+    },
+    {
+      "id": "14445736-771b-4a1c-959a-4e2bc79a6b01",
+      "title": "AI Silicon Supply",
+      "slug": "ai-silicon-supply",
+      "url": "/blog/ai-silicon-supply",
+      "tags": [],
+      "excerpt": "A deep-dive explainer on how advanced chips move from fabrication plants to AI data centers, why the supply chain is strained, and what policy shifts mean for e",
+      "featuredImageUrl": "/assets/cpt/d22c78ace8498d44.webp",
+      "updatedAt": "2026-12-07T04:15:49.065Z"
+    },
+    {
+      "id": "b19836b8-487a-47b9-b042-24933c4de5e8",
+      "title": "Urban Transit Outlook",
+      "slug": "urban-transit-outlook",
+      "url": "/blog/urban-transit-outlook",
+      "tags": [],
+      "excerpt": "The urban transit outlook for 2025 hinges on federal funding cycles, electrification timelines, and the computing demands of modern signaling systems. The Signa",
+      "featuredImageUrl": "/assets/cpt/blog-urban-transit-outlook.webp",
+      "updatedAt": "2026-12-07T04:15:29.882Z"
+    },
+    {
+      "id": "c1041c0c-6afb-4689-a2b5-1a575e1b344f",
+      "title": "Clean Energy Policy",
+      "slug": "clean-energy-policy",
+      "url": "/blog/clean-energy-policy",
+      "tags": [],
+      "excerpt": "A concise editorial overview of clean energy policy, covering federal incentives, grid interconnection, storage mandates, and what policy trackers should watch ",
+      "featuredImageUrl": "/assets/cpt/blog-clean-energy-policy.webp",
+      "updatedAt": "2026-12-07T04:15:55.565Z"
+    },
+    {
+      "id": "ae4a448b-64e1-4212-b11d-e3c897c5edb9",
+      "title": "Grid Storage Briefs Policy Shifts Explained",
+      "slug": "grid-storage-briefs-policy-shifts-explained",
+      "url": "/blog/grid-storage-briefs-policy-shifts-explained",
+      "tags": [],
+      "excerpt": "A policy-focused explainer on how recent regulatory shifts are reshaping grid storage economics, interconnection queues, and procurement mandates across key US ",
+      "featuredImageUrl": "/assets/cpt/7f8c8edaa5c2aef1.webp",
+      "updatedAt": "2026-12-07T04:16:23.431Z"
+    },
+    {
+      "id": "4f3f10ef-558c-4634-bdf9-9090c4749e8b",
+      "title": "AI Silicon Supply Cost Drivers in 2026",
+      "slug": "ai-silicon-supply-cost-drivers-in-2026",
+      "url": "/blog/ai-silicon-supply-cost-drivers-in-2026",
+      "tags": [],
+      "excerpt": "Wafer pricing, advanced packaging, HBM memory, and electricity costs are converging to shape what AI accelerators will cost in 2026. The Signal Ledger breaks do",
+      "featuredImageUrl": "/assets/cpt/c21cb4171546bf93.webp",
+      "updatedAt": "2026-12-07T04:16:33.825Z"
+    },
+    {
+      "id": "e54ad52f-3a9f-46c3-9f01-9c204ce04686",
+      "title": "What Drives Urban Transit Outlook?",
+      "slug": "what-drives-urban-transit-outlook",
+      "url": "/blog/what-drives-urban-transit-outlook",
+      "tags": [],
+      "excerpt": "A data-driven explainer on the funding, technology, and ridership forces shaping the urban transit outlook for 2025 and beyond.",
+      "featuredImageUrl": "/assets/cpt/39387e38f393c5e0.webp",
+      "updatedAt": "2026-12-07T04:16:33.728Z"
+    },
+    {
+      "id": "a7d4089d-dbef-4e5e-b8bc-a8372046fde3",
+      "title": "Clean Energy Policy vs Legacy Infrastructure",
+      "slug": "clean-energy-policy-vs-legacy-infrastructure",
+      "url": "/blog/clean-energy-policy-vs-legacy-infrastructure",
+      "tags": [],
+      "excerpt": "A comparison of clean energy policy mandates against legacy infrastructure economics, covering interconnection queues, grid storage, and capital allocation trad",
+      "featuredImageUrl": "/assets/cpt/117005477427cca6.webp",
+      "updatedAt": "2026-12-07T04:16:32.600Z"
+    },
+    {
+      "id": "3683d2aa-e378-4a1f-b7ff-fac8541d8211",
+      "title": "How Teams Evaluate Grid Storage Briefs?",
+      "slug": "how-teams-evaluate-grid-storage-briefs",
+      "url": "/blog/how-teams-evaluate-grid-storage-briefs",
+      "tags": [],
+      "excerpt": "...",
+      "featuredImageUrl": "/assets/cpt/fe5ee9f17e8cf8e5.webp",
+      "updatedAt": "2026-12-07T04:16:25.986Z"
+    },
+    {
+      "id": "64310931-ade1-4868-bd63-91cbbf311b81",
+      "title": "5 Signals Shaping AI Silicon Supply",
+      "slug": "5-signals-shaping-ai-silicon-supply",
+      "url": "/blog/5-signals-shaping-ai-silicon-supply",
+      "tags": [],
+      "excerpt": "Five developments in advanced packaging, memory, power delivery, and policy are redrawing the AI silicon supply map. The Signal Ledger breaks down what each sig",
+      "featuredImageUrl": "/assets/cpt/fde39b7beb5fe51d.webp",
+      "updatedAt": "2026-12-07T04:17:21.525Z"
+    }
+  ]
+}

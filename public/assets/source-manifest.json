@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "totalAssets": 6,
+  "assets": [
+    {
+      "slot": "about__features__card-image-2",
+      "targetFile": "/assets/images/about__features__card-image-2.webp",
+      "sourceFile": "website-images/about__features__card-image-2.webp",
+      "sha256": "ef81237541bf52aa84a3d78a50b6c3c8a4298b26d8de40f10ebda9934eefca70"
+    },
+    {
+      "slot": "blog__features-2__card-image",
+      "targetFile": "/assets/images/blog__features-2__card-image.webp",
+      "sourceFile": "website-images/blog__features-2__card-image.webp",
+      "sha256": "68bb640c807d25fe4a782e3227e6ba67bebcb9fc8f259c2f2a4977031e9a90ed"
+    },
+    {
+      "slot": "blog__product-grid__card-image",
+      "targetFile": "/assets/images/blog__product-grid__card-image.webp",
+      "sourceFile": "website-images/blog__product-grid__card-image.webp",
+      "sha256": "a32d0fba3115acaa3a4c2beff153484f0784c466974f8cfa7502c02c719bde64"
+    },
+    {
+      "slot": "home__features-4__card-image-2",
+      "targetFile": "/assets/images/home__features-4__card-image-2.webp",
+      "sourceFile": "website-images/home__features-4__card-image-2.webp",
+      "sha256": "9a1edd8babc4983424db8c8d7553987c310352cfad327f180d772d41e355b6a6"
+    },
+    {
+      "slot": "home__features-4__card-image-3",
+      "targetFile": "/assets/images/home__features-4__card-image-3.webp",
+      "sourceFile": "website-images/home__features-4__card-image-3.webp",
+      "sha256": "56ebb215cc31fc7494a5cb1bf2c1ff57b656d9bdf985c0ba655272616a921f5a"
+    },
+    {
+      "slot": "home__features-4__card-image",
+      "targetFile": "/assets/images/home__features-4__card-image.webp",
+      "sourceFile": "website-images/home__features-4__card-image.webp",
+      "sha256": "77df57e3cbcf713f992878cdbb60b3900bcdeef64432f9ccfdc34166803d364e"
+    }
+  ]
+}

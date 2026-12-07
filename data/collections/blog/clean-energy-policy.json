@@ -1,0 +1,167 @@
+{
+  "id": "c1041c0c-6afb-4689-a2b5-1a575e1b344f",
+  "title": "Clean Energy Policy in Washington",
+  "slug": "clean-energy-policy",
+  "primaryKeyword": "clean energy policy",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Stay Ahead of Every Policy Shift",
+      "buttonLink": "/contact?service=Clean%20Energy%20Policy%20in%20Washington",
+      "buttonText": "Contact Our Team",
+      "description": "Talk with our Washington team about tailored clean energy policy coverage and trackers for your organization."
+    },
+    "faqs": [
+      {
+        "answer": "Briefs are published every business day, with deep-dive explainers and tracker updates added weekly or as major rules move.",
+        "question": "How often are clean energy policy briefs published?"
+      },
+      {
+        "answer": "Coverage spans energy infrastructure, storage and grid policy, AI silicon supply chains, and urban transit funding at federal and state levels.",
+        "question": "What topics does the policy coverage include?"
+      },
+      {
+        "answer": "No preparation is required. Simply contact our team, share your focus areas, and we will tailor the briefing plan for you.",
+        "question": "How should I prepare before subscribing?"
+      },
+      {
+        "answer": "Use the contact page or call our Washington team to schedule a short consultation about your policy intelligence needs.",
+        "question": "How do I book a consultation with The Signal Ledger?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact?service=Clean%20Energy%20Policy%20in%20Washington",
+      "ctaText": "Contact Our Team",
+      "headline": "Clean Energy Policy in Washington",
+      "subheadline": "Track the rules reshaping America's energy transition. The Signal Ledger delivers concise briefs and policy trackers trusted by professionals across Washington and beyond."
+    },
+    "slots": {
+      "introBody": "From tax credit revisions to interconnection reform, clean energy policy moves fast and touches every part of the energy economy. The Signal Ledger breaks down each development into plain-language briefs, timelines, and impact summaries.",
+      "closingBody": "Stay ahead of the next mandate, incentive, or rule change with coverage built for professionals who need signal, not noise.",
+      "introHeading": "Explore Clean Energy Policy",
+      "sectionOneBody": "Daily news briefs on legislative action, deep-dive explainers on complex rulemakings, and living policy trackers that follow energy infrastructure, AI silicon supply chains, and urban transit funding from draft to implementation.",
+      "sectionTwoBody": "Every brief is checked against verified standards and primary documents before publication. Our Washington desk maintains dedicated client care, offering context and follow-up that generic news feeds cannot match.",
+      "sectionOneHeading": "What Our Policy Coverage Includes",
+      "sectionTwoHeading": "Why Readers Trust The Signal Ledger"
+    },
+    "excerpt": "Track the rules reshaping America's energy transition. The Signal Ledger delivers concise briefs and policy trackers trusted by professionals across Washington ",
+    "process": {
+      "steps": [
+        {
+          "title": "Reach Out",
+          "stepNumber": 1,
+          "description": "Contact our Washington team through /contact to discuss your coverage needs and focus areas."
+        },
+        {
+          "title": "Tailored Briefing Plan",
+          "stepNumber": 2,
+          "description": "We align our trackers and briefs to the policy domains that matter most to your organization."
+        },
+        {
+          "title": "Receive Ongoing Coverage",
+          "stepNumber": 3,
+          "description": "Start receiving daily briefs and quarterly reviews, with dedicated client care throughout."
+        }
+      ],
+      "headline": "How to Get Started"
+    },
+    "features": [
+      {
+        "title": "Daily Policy Briefs",
+        "description": "Concise morning summaries of clean energy policy developments, written for fast executive reading."
+      },
+      {
+        "title": "Deep-Dive Explainers",
+        "description": "Long-form analysis translating dense rulemakings into clear implications for grid, storage, and transit stakeholders."
+      },
+      {
+        "title": "Living Policy Trackers",
+        "description": "Continuously updated dashboards following legislation and regulation across energy infrastructure and supply chains."
+      },
+      {
+        "title": "Verified Source Standards",
+        "description": "Every claim is checked against primary documents, ensuring reporting you can cite with confidence."
+      }
+    ],
+    "overview": [
+      "This clean energy policy overview distills federal legislation, state mandates, and regulatory shifts into daily briefs you can read in minutes. Our Washington-based editorial team verifies every claim against primary sources, so decision-makers can act on credible information without wading through hundreds of pages of rulemaking.",
+      "Readers gain a clear picture of how clean energy policy affects grid development, storage deployment, and transit funding. Each tracker and deep-dive explainer connects policy text to real infrastructure outcomes, helping executives, analysts, and public-sector teams anticipate change rather than react to headlines."
+    ],
+    "serviceAreas": [
+      "Washington, DC"
+    ],
+    "featuredImageUrl": "/assets/cpt/415d9ebaf91e758b.webp",
+    "imagePromptVersion": 2
+  },
+  "featuredImageUrl": "/assets/cpt/415d9ebaf91e758b.webp",
+  "seoMetadata": {
+    "h1": "Clean Energy Policy in Washington",
+    "firstH2": "Explore Clean Energy Policy",
+    "schemas": [
+      {
+        "url": "https://wlr-the-signal-ledger-12da4d8d.vercel.app/blog/clean-energy-policy",
+        "name": "Clean Energy Policy in Washington",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "The Signal Ledger",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover clean energy policy with The Signal Ledger. Featuring verified standards and dedicated client care in Washington. Call our team now.",
+        "serviceType": "clean energy policy"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How often are clean energy policy briefs published?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Briefs are published every business day, with deep-dive explainers and tracker updates added weekly or as major rules move.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What topics does the policy coverage include?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Coverage spans energy infrastructure, storage and grid policy, AI silicon supply chains, and urban transit funding at federal and state levels.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How should I prepare before subscribing?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No preparation is required. Simply contact our team, share your focus areas, and we will tailor the briefing plan for you.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I book a consultation with The Signal Ledger?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use the contact page or call our Washington team to schedule a short consultation about your policy intelligence needs.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-the-signal-ledger-12da4d8d.vercel.app",
+        "name": "The Signal Ledger",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover clean energy policy with The Signal Ledger. Featuring verified standards and dedicated client care in Washington. Call our team now."
+      }
+    ],
+    "metaTitle": "The Signal Ledger | Clean Energy Policy (Overview) |...",
+    "keywordDensity": 4.53,
+    "primaryKeyword": "clean energy policy",
+    "metaDescription": "Discover clean energy policy with The Signal Ledger. Featuring verified standards and dedicated client care in Washington. Call our team now.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-12-07T02:33:02.251Z"
+}

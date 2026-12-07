@@ -1,0 +1,48 @@
+{
+  "postTypeSlug": "blog",
+  "routePrefix": "/blog",
+  "includeParentSlug": true,
+  "generatedAt": "2026-12-07T02:33:03.639Z",
+  "posts": [
+    {
+      "id": "c3a2ecc6-664e-440e-b495-9427a9a35934",
+      "title": "Grid Storage Briefs in Washington",
+      "slug": "grid-storage-briefs",
+      "url": "/blog/grid-storage-briefs",
+      "tags": [],
+      "excerpt": "Daily grid storage briefs that cut through the noise. Track battery deployments, policy shifts, and market moves in minutes, not hours.",
+      "featuredImageUrl": "/assets/cpt/5e198bc1ed4bac20.webp",
+      "updatedAt": "2026-12-07T02:32:29.143Z"
+    },
+    {
+      "id": "ad7d38bd-d695-4009-93f9-1e1fa6abeebc",
+      "title": "AI Silicon Supply Chain in Washington",
+      "slug": "ai-silicon-supply-chain",
+      "url": "/blog/ai-silicon-supply-chain",
+      "tags": [],
+      "excerpt": "Daily briefs and deep-dive explainers tracking the AI silicon supply chain from fab to server rack. The Signal Ledger keeps Washington readers ahead of every co",
+      "featuredImageUrl": "/assets/cpt/5d13ee6ad2a83782.webp",
+      "updatedAt": "2026-12-07T02:32:16.596Z"
+    },
+    {
+      "id": "b19836b8-487a-47b9-b042-24933c4de5e8",
+      "title": "Urban Transit Outlook in Washington",
+      "slug": "urban-transit-outlook",
+      "url": "/blog/urban-transit-outlook",
+      "tags": [],
+      "excerpt": "Daily briefs and policy trackers that decode the urban transit outlook for planners, investors, and operators. Stay ahead of funding shifts, fleet electrificati",
+      "featuredImageUrl": "/assets/cpt/ef76dd57fdf7e5ef.webp",
+      "updatedAt": "2026-12-07T02:32:35.542Z"
+    },
+    {
+      "id": "c1041c0c-6afb-4689-a2b5-1a575e1b344f",
+      "title": "Clean Energy Policy in Washington",
+      "slug": "clean-energy-policy",
+      "url": "/blog/clean-energy-policy",
+      "tags": [],
+      "excerpt": "Track the rules reshaping America's energy transition. The Signal Ledger delivers concise briefs and policy trackers trusted by professionals across Washington ",
+      "featuredImageUrl": "/assets/cpt/415d9ebaf91e758b.webp",
+      "updatedAt": "2026-12-07T02:33:02.251Z"
+    }
+  ]
+}

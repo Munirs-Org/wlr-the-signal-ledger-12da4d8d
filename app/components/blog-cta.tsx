@@ -1,31 +1,28 @@
 import Link from "next/link";
-import { Button } from "@/components/ui/button";
 
 export default function BlogCta() {
   return (
     <section
-      id="newsletter-cta-band"
-      aria-labelledby="newsletter-cta-heading"
-      className="wlr-bg-studio-glow w-full bg-[var(--accent)] py-20 md:py-28"
+      aria-labelledby="blog-cta-heading"
+      className="w-full bg-[#141414] py-20 md:py-28"
     >
-      <div className="mx-auto max-w-7xl px-6 md:px-12">
-        <div className="mx-auto grid max-w-2xl grid-cols-1 justify-items-center gap-6 text-center">
-          <h2
-            id="newsletter-cta-heading"
-            className="font-serif text-4xl text-[var(--accent-foreground)] md:text-5xl"
+      <div className="mx-auto max-w-3xl px-6 text-center">
+        <h2
+          id="blog-cta-heading"
+          className="font-serif text-4xl tracking-tight text-[#f7f5f0] md:text-5xl"
+        >
+          Daily Insights, Straight to Your Inbox
+        </h2>
+        <p className="mt-4 font-sans text-lg text-[#d8d4ca]">
+          Concise. Authoritative. Essential.
+        </p>
+        <div className="mt-8">
+          <Link
+            href="/blog"
+            className="inline-flex items-center justify-center rounded-[8px] bg-[#c8102e] px-6 py-3 font-sans text-sm font-medium text-[var(--primary-foreground)] transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#c8102e]"
           >
-            Daily Insights, Straight to Your Inbox
-          </h2>
-          <p className="font-sans text-lg text-[var(--accent-foreground)]/80">
-            Concise. Authoritative. Essential.
-          </p>
-          <Button
-            asChild
-            size="lg"
-            className="mt-2 bg-[var(--primary)] text-[var(--primary-foreground)] transition-transform hover:translate-y-0.5 focus-visible:ring-2 focus-visible:ring-offset-2"
-          >
-            <Link href="/blog">Read Today&apos;s Briefings</Link>
-          </Button>
+            Read Today&apos;s Briefings
+          </Link>
         </div>
       </div>
     </section>

@@ -37,13 +37,13 @@ export default function AboutHero() {
             </p>
           </div>
 
-          <h2 className="font-sans text-base leading-relaxed text-ink/70 md:text-lg">
+          <p className="font-sans text-base leading-relaxed text-ink/70 md:text-lg">
             Concise daily briefs, deep-dive explainers, and policy trackers on
             energy infrastructure, AI silicon supply chains, and urban transit,
             published from Washington, DC.
-          </h2>
+          </p>
 
-          {/* Key points with crimson status dots */}
+          {/* Key points with neutral markers (accent budget reserved for CTA) */}
           <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
             {keyPoints.map((point) => (
               <li
@@ -52,7 +52,7 @@ export default function AboutHero() {
               >
                 <span
                   aria-hidden="true"
-                  className="inline-block h-2 w-2 rounded-full bg-primary"
+                  className="inline-block h-1.5 w-1.5 rounded-full bg-ink/40"
                 />
                 {point}
               </li>

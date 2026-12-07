@@ -68,7 +68,7 @@ export default function AboutSplitStory() {
                 >
                   <span
                     aria-hidden="true"
-                    className="mt-[7px] h-2 w-2 shrink-0 rounded-full bg-[#c8102e]"
+                    className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#141414]/40"
                   />
                   {point}
                 </li>
